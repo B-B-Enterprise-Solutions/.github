@@ -12,7 +12,7 @@
 
 ## What we do
 
-| - **SAP Document and Reporting Compliance**: e-invoicing, e-reporting and statutory reporting mandates, from the first country to a global rollout.
+- **SAP Document and Reporting Compliance**: e-invoicing, e-reporting and statutory reporting mandates, from the first country to a global rollout.
 - **SAP Business AI Platform** (formerly SAP BTP): extensions, integrations and SAP Fiori apps that drive digital transformation while keeping the core clean.
 - **SAP Support**: support tailored to your business, for optimal performance and minimal disruption.
 
