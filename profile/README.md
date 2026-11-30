@@ -21,14 +21,8 @@
 ## Our products
 
 - **GenB AI®**: analyzes eDocument errors from the SAP cockpit and the XML, answers in the user's language and tracks KPIs, on SAP Fiori.
-- **GENB Accelerator**: map legal XML formats to SAP fields visually, describe requirements in plain language, and get reviewed ABAP for SAP DRC extensions. [See the demo →](https://b-b-enterprise-solutions.github.io/genb-accelerator-mock/)
+- **GENB Accelerator**: map legal XML formats to SAP fields visually, describe requirements in plain language, and get reviewed ABAP for SAP DRC extensions.
 - **Document printing**: low-code, clean-core output for SD, MM and FI documents.
-
-## On GitHub
-
-Most of our work is built with and for our clients and stays private. What we share publicly:
-
-- [**genb-accelerator-mock**](https://github.com/B-B-Enterprise-Solutions/genb-accelerator-mock): the clickable concept demo of the GENB Accelerator (OpenUI5, SAP Fiori launchpad).
 
 ---
 
